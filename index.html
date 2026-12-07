@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #111111;
+            margin: 0;
+            padding: 20px;
+        }
+        .page {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 2px solid #222222;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+        }
+        .header-top h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .header-top .date {
+            font-size: 15px;
+            color: #444444;
+        }
+        .nav-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            border-top: 2px solid #222222;
+            border-bottom: 2px solid #222222;
+            padding: 12px 0;
+            margin-bottom: 14px;
+        }
+        .nav-box {
+            border: 1.5px solid #222222;
+            padding: 8px 12px;
+            text-align: center;
+            min-height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .quote-row {
+            border-bottom: 2px solid #222222;
+            padding: 10px 8px 16px;
+            text-align: center;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 16px;
+            min-height: 26px;
+        }
+        .content-row {
+            display: grid;
+            grid-template-columns: 1fr 0.7fr 1.3fr;
+            gap: 16px;
+            align-items: start;
+            margin-bottom: 24px;
+        }
+        .photo-block {
+            border: 1.5px solid #222222;
+            padding: 8px;
+            text-align: center;
+        }
+        .photo-block img {
+            width: 100%;
+            max-width: 220px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .list-block ol {
+            margin: 0;
+            padding-left: 24px;
+            font-size: 17px;
+            line-height: 2;
+        }
+        .facts-block h2 {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+        }
+        footer {
+            border-top: 2px solid #222222;
+            padding-top: 14px;
+            text-align: center;
+            font-size: 17px;
+        }
+        footer a {
+            color: #111111;
+            text-decoration: none;
+        }
+        @media (max-width: 700px) {
+            .nav-row,
+            .content-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+
+    <header>
+        <div class="header-top">
+            <h1>Портфоліо</h1>
+            <span class="date">24.11.2026</span>
+        </div>
+        <nav class="nav-row">
+            <div class="nav-box">Головна</div>
+            <div class="nav-box"></div>
+            <div class="nav-box"></div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="quote-row">
+            Цитата
+        </div>
+
+        <div class="content-row">
+            <div class="photo-block">
+                <img src="IMG_1831.jpeg" alt="Фото">
+            </div>
+
+            <div class="list-block">
+                <ol>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ol>
+            </div>
+
+            <div class="facts-block">
+                <h2>Факти про мене</h2>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="mailto:19ln25@liceum.ndu.edu.ua">19ln25@liceum.ndu.edu.ua</a>
+    </footer>
+
+</div>
+
+</body>
+</html>
