@@ -10,95 +10,100 @@
             background-color: #f4f6f9;
             color: #111111;
             margin: 0;
-            padding: 20px;
+            padding: 30px 20px;
         }
         .page {
-            max-width: 850px;
+            max-width: 820px;
             margin: 0 auto;
             background-color: #ffffff;
             border: 2px solid #222222;
-            padding: 20px;
+            padding: 28px 32px;
             box-sizing: border-box;
         }
-        .header-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 12px;
+        header {
+            margin-bottom: 20px;
         }
-        .header-top h1 {
-            margin: 0;
+        header h1 {
+            margin: 0 0 18px 0;
             font-size: 28px;
-        }
-        .header-top .date {
-            font-size: 15px;
-            color: #444444;
+            font-weight: 700;
         }
         .nav-row {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
+            gap: 16px;
             border-top: 2px solid #222222;
             border-bottom: 2px solid #222222;
-            padding: 12px 0;
-            margin-bottom: 14px;
+            padding: 14px 0;
         }
         .nav-box {
             border: 1.5px solid #222222;
-            padding: 8px 12px;
+            padding: 10px 14px;
             text-align: center;
-            min-height: 24px;
+            min-height: 22px;
             display: flex;
             align-items: center;
             justify-content: center;
+            font-size: 16px;
         }
         .quote-row {
             border-bottom: 2px solid #222222;
-            padding: 10px 8px 16px;
+            padding: 14px 10px 18px;
             text-align: center;
             font-style: italic;
             font-size: 18px;
-            margin-bottom: 16px;
-            min-height: 26px;
+            margin-bottom: 24px;
         }
         .content-row {
             display: grid;
-            grid-template-columns: 1fr 0.7fr 1.3fr;
-            gap: 16px;
-            align-items: start;
-            margin-bottom: 24px;
+            grid-template-columns: 220px 90px 1fr;
+            gap: 28px;
+            align-items: stretch;
         }
         .photo-block {
             border: 1.5px solid #222222;
             padding: 8px;
-            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         .photo-block img {
             width: 100%;
-            max-width: 220px;
             height: auto;
             display: block;
-            margin: 0 auto;
+        }
+        .list-block {
+            padding-top: 6px;
         }
         .list-block ol {
             margin: 0;
             padding-left: 24px;
-            font-size: 17px;
-            line-height: 2;
+            font-size: 18px;
+            line-height: 2.2;
+        }
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding-top: 6px;
         }
         .facts-block h2 {
-            margin: 0 0 10px 0;
+            margin: 0 0 16px 0;
             font-size: 20px;
+            font-weight: 700;
         }
         footer {
-            border-top: 2px solid #222222;
-            padding-top: 14px;
-            text-align: center;
-            font-size: 17px;
+            margin-top: 40px;
+            padding-top: 12px;
+            border-top: 1.5px solid #222222;
+            font-size: 16px;
         }
         footer a {
             color: #111111;
             text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
         }
         @media (max-width: 700px) {
             .nav-row,
@@ -113,10 +118,7 @@
 <div class="page">
 
     <header>
-        <div class="header-top">
-            <h1>Портфоліо</h1>
-            <span class="date">24.11.2026</span>
-        </div>
+        <h1>Портфоліо</h1>
         <nav class="nav-row">
             <div class="nav-box">Головна</div>
             <div class="nav-box"></div>
@@ -142,15 +144,17 @@
                 </ol>
             </div>
 
-            <div class="facts-block">
-                <h2>Факти про мене</h2>
+            <div class="right-column">
+                <div class="facts-block">
+                    <h2>Факти про мене</h2>
+                </div>
+
+                <footer>
+                    <a href="mailto:19ln25@liceum.ndu.edu.ua">19ln25@liceum.ndu.edu.ua</a>
+                </footer>
             </div>
         </div>
     </main>
-
-    <footer>
-        <a href="mailto:19ln25@liceum.ndu.edu.ua">19ln25@liceum.ndu.edu.ua</a>
-    </footer>
 
 </div>
 
